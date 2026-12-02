@@ -12,7 +12,7 @@ source:
     - patches/0001-remove-conflicting-getopt-declaration.patch
 
 build:
-  number: 1
+  number: 2
   skip:
     - win
 
