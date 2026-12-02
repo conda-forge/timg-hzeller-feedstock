@@ -13,7 +13,7 @@ channel_targets:
 cxx_compiler:
 - clangxx
 cxx_compiler_version:
-- '21'
+- '22'
 expat:
 - '2'
 ffmpeg:
@@ -21,7 +21,7 @@ ffmpeg:
 glib:
 - '2'
 libdeflate:
-- '1.26'
+- '1.27'
 libjpeg_turbo:
 - '3'
 librsvg:
