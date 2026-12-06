@@ -29,6 +29,6 @@ libjpeg_turbo:
 librsvg:
 - '2'
 poppler:
-- '26.11'
+- '26.12'
 target_platform:
 - linux-64

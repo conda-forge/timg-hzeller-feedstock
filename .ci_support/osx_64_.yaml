@@ -29,6 +29,6 @@ librsvg:
 macos_machine:
 - x86_64-apple-darwin13.4.0
 poppler:
-- '26.11'
+- '26.12'
 target_platform:
 - osx-64
